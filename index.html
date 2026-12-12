@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harpia Turismo | Agência de Viagens e Pacotes Turísticos</title>
+  <link rel="stylesheet" href="style.css?v=23">
+</head>
+<body>
+  <header class="topo" id="topo">
+    <div class="container nav-flex">
+            <div class="marca">
+        <a href="#topo" class="logo-link" aria-label="Harpia Turismo — Voltar ao início" title="Voltar ao início">
+          <img
+          src="Harpia_Logo_Fundo-Branco.webp"
+          alt="Logo Harpia Turismo"
+          class="logo-img-topo"
+        >
+        </a>
+        <div class="marca-texto">
+          <h1>Harpia Turismo</h1>
+          <small>Viagens, Pacotes &amp; Consultoria Personalizada</small>
+        </div>
+      </div>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#pacotes">Pacotes &amp; Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#simulador">Cotação Online</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-conteudo">
+      <span class="badge">Atendimento Consultivo em Brasília - DF e Online</span>
+      <h2>Planeje sua próxima viagem com segurança, parcelamento facilitado e suporte completo.</h2>
+      <p>Pacotes nacionais e internacionais, cruzeiros, passagens aéreas, hospedagens e seguro viagem com curadoria personalizada para você e sua família.</p>
+      <div class="hero-botoes">
+        <a href="#simulador" class="btn btn-primario">Simular Orçamento</a>
+        <a href="#pacotes" class="btn btn-secundario">Ver Destinos e Serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="secao">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Sobre a Harpia Turismo</h2>
+        <p>Unindo a confiança do atendimento humanizado à agilidade das plataformas digitais de reservas.</p>
+      </div>
+      <div class="grid-sobre">
+        <div class="card-info">
+          <h3>Missão</h3>
+          <p>Formatar roteiros e pacotes turísticos sob medida, adaptando condições de pagamento à realidade de cada cliente para tornar o turismo acessível e seguro.</p>
+        </div>
+        <div class="card-info">
+          <h3>Visão</h3>
+          <p>Ser referência em consultoria de viagens em Brasília e no ambiente digital, entregando experiências memoráveis com transparência e qualidade.</p>
+        </div>
+        <div class="card-info">
+          <h3>Turismo Consciente</h3>
+          <p>Compromisso com práticas sustentáveis, digitalização de vouchers e incentivo a destinos e parceiros responsáveis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pacotes" class="secao secao-clara">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Pacotes &amp; Serviços Turísticos</h2>
+        <p>Filtre por categoria e confira opções de roteiros e serviços disponíveis.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar serviços">
+        <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+        <button class="filtro-btn" data-categoria="pacotes">Pacotes &amp; Aéreo</button>
+        <button class="filtro-btn" data-categoria="cruzeiros">Cruzeiros</button>
+        <button class="filtro-btn" data-categoria="servicos">Seguros, Carros &amp; Parques</button>
+      </div>
+
+      <div class="grid-pacotes" id="lista-pacotes">
+        <article class="card-pacote" data-categoria="pacotes">
+          <div class="tag-pacote">Nacional • 6 dias</div>
+          <h3>Fortaleza: Aéreo + Hotel</h3>
+          <p>Passagens aéreas ida e volta + hospedagem com café da manhã em hotel bem localizado.</p>
+          <div class="preco-box">
+            <span>A partir de <strong>12x R$ 151,00</strong></span>
+            <small>ou R$ 1.812,00 à vista</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Fortaleza: Aéreo + Hotel">Solicitar este pacote</button>
+        </article>
+
+        <article class="card-pacote" data-categoria="pacotes">
+          <div class="tag-pacote">Nacional • Completo</div>
+          <h3>Pacote Nacional Aracaju</h3>
+          <p>Roteiro ideal para famílias com voo, hotel e assistência completa no destino.</p>
+          <div class="preco-box">
+            <span>A partir de <strong>12x R$ 375,00</strong></span>
+            <small>ou R$ 4.500,00 à vista</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Pacote Nacional Aracaju">Solicitar este pacote</button>
+        </article>
+
+        <article class="card-pacote" data-categoria="pacotes">
+          <div class="tag-pacote">Internacional</div>
+          <h3>Circuito Europa — Lisboa &amp; Roteiros</h3>
+          <p>Passagens aéreas internacionais e circuitos guiados com suporte em português.</p>
+          <div class="preco-box">
+            <span>A partir de <strong>12x R$ 344,00</strong></span>
+            <small>Aéreo a partir de R$ 4.128,00</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Circuito Europa / Lisboa">Solicitar este pacote</button>
+        </article>
+
+        <article class="card-pacote" data-categoria="cruzeiros">
+          <div class="tag-pacote">Marítimo • 2 Adultos</div>
+          <h3>Cruzeiros América do Sul &amp; Caribe</h3>
+          <p>Cabines para casal ou família em navios MSC e Costa com pensão completa a bordo.</p>
+          <div class="preco-box">
+            <span>A partir de <strong>12x R$ 416,67</strong></span>
+            <small>ou R$ 5.000,00 (cabine 2 adultos)</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Cruzeiro América do Sul / Caribe">Solicitar este pacote</button>
+        </article>
+
+        <article class="card-pacote" data-categoria="servicos">
+          <div class="tag-pacote">Parques &amp; Atrações</div>
+          <h3>Ingressos Disney &amp; Beto Carrero</h3>
+          <p>Ingressos oficiais para parques temáticos nacionais e internacionais sem filas.</p>
+          <div class="preco-box">
+            <span>A partir de <strong>R$ 139,90</strong></span>
+            <small>Beto Carrero 1 dia | Disney 4 dias: R$ 2.524,50</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Ingressos Parques Temáticos">Solicitar este pacote</button>
+        </article>
+
+        <article class="card-pacote" data-categoria="servicos">
+          <div class="tag-pacote">Proteção &amp; Mobilidade</div>
+          <h3>Seguro Viagem &amp; Locação de Carros</h3>
+          <p>Cobertura médica nacional/internacional e aluguel de veículos no Brasil e exterior.</p>
+          <div class="preco-box">
+            <span>Seguro a partir de <strong>R$ 65,82</strong></span>
+            <small>1 semana nacional | Aluguel 10 dias: R$ 1.207,70</small>
+          </div>
+          <button class="btn-selecionar" data-destino="Seguro Viagem / Locação de Carros">Solicitar este pacote</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferenciais" class="secao">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Por que viajar com a Harpia Turismo?</h2>
+        <p>Estrutura pensada para oferecer tranquilidade antes, durante e depois do embarque.</p>
+      </div>
+      <div class="grid-diferenciais">
+        <div class="item-dif">
+          <strong>💳 Parcelamento Facilitado</strong>
+          <p>Opções em até 12x no cartão de crédito, Pix, boleto bancário e condições especiais.</p>
+        </div>
+        <div class="item-dif">
+          <strong>🛡️ Suporte ao Viajante 24h</strong>
+          <p>Assistência contínua para imprevistos, remarcações e acompanhamento pós-venda.</p>
+        </div>
+        <div class="item-dif">
+          <strong>🤝 Atendimento Omnicanal</strong>
+          <p>Comece sua cotação pelo site e finalize por WhatsApp, telefone ou atendimento consultivo.</p>
+        </div>
+        <div class="item-dif">
+          <strong>✈️ Operadoras Consolidadas</strong>
+          <p>Acesso a tarifas competitivas e ampla rede de companhias aéreas, hotéis e cruzeiros.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="simulador" class="secao secao-clara">
+    <div class="container">
+      <div class="cabecalho-secao">
+        <h2>Simulador Rápido de Cotação</h2>
+        <p>Preencha suas preferências para gerar uma proposta preliminar instantânea.</p>
+      </div>
+
+      <div class="simulador-box">
+        <form id="form-cotacao" class="form-grid" autocomplete="on" action="#simulador">
+          <div class="campo">
+            <label for="nome">Seu nome completo</label>
+            <input
+              type="text"
+              id="nome"
+              name="name"
+              autocomplete="name"
+              placeholder="Ex.: João da Silva"
+              required
+            >
+          </div>
+
+          <div class="campo">
+            <label for="whatsapp">WhatsApp / Telefone (DDD + 9 dígitos)</label>
+            <input
+              type="tel"
+              id="whatsapp"
+              name="tel"
+              autocomplete="tel-national"
+              inputmode="numeric"
+              maxlength="15"
+              pattern="\(\d{2}\)\s9\d{4}-\d{4}"
+              placeholder="(61) 99999-9999"
+              title="Digite o DDD e o número de celular com 9 dígitos no formato (61) 99999-9999"
+              required
+            >
+            <small class="dica-campo">Formato obrigatório: (DDD) 9XXXX-XXXX</small>
+          </div>
+
+          <div class="campo">
+            <label for="destino">Destino ou Serviço de Interesse</label>
+            <select id="destino" name="destino">
+              <option value="Fortaleza: Aéreo + Hotel">Fortaleza: Aéreo + Hotel</option>
+              <option value="Pacote Nacional Aracaju">Pacote Nacional Aracaju</option>
+              <option value="Circuito Europa / Lisboa">Circuito Europa / Lisboa</option>
+              <option value="Cruzeiro América do Sul / Caribe">Cruzeiro América do Sul / Caribe</option>
+              <option value="Ingressos Parques Temáticos">Ingressos Parques Temáticos</option>
+              <option value="Seguro Viagem / Locação de Carros">Seguro Viagem / Locação de Carros</option>
+              <option value="Roteiro Personalizado">Outro Roteiro Personalizado</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="viajantes">Perfil dos Viajantes</label>
+            <select id="viajantes" name="viajantes">
+              <option value="Individual (1 pessoa)">Individual (1 pessoa)</option>
+              <option value="Casal (2 pessoas)" selected>Casal (2 pessoas)</option>
+              <option value="Família (3 a 5 pessoas)">Família (3 a 5 pessoas)</option>
+              <option value="Grupo (acima de 5 pessoas)">Grupo (acima de 5 pessoas)</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="orcamento">Faixa de Investimento Estimada</label>
+            <select id="orcamento" name="orcamento">
+              <option value="Até R$ 4.000,00">Até R$ 4.000,00</option>
+              <option value="De R$ 4.001,00 a R$ 6.000,00">De R$ 4.001,00 a R$ 6.000,00</option>
+              <option value="De R$ 6.001,00 a R$ 8.000,00">De R$ 6.001,00 a R$ 8.000,00</option>
+              <option value="Acima de R$ 8.000,00">Acima de R$ 8.000,00</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="pagamento">Preferência de Pagamento</label>
+            <select id="pagamento" name="pagamento">
+              <option value="Cartão de Crédito em até 12x">Cartão de Crédito em até 12x</option>
+              <option value="Boleto Parcelado">Boleto Parcelado</option>
+              <option value="Pix / À Vista">Pix / À Vista</option>
+            </select>
+          </div>
+
+          <div class="campo campo-full">
+            <label for="observacoes">Datas previstas ou observações</label>
+            <textarea id="observacoes" name="observacoes" rows="2" placeholder="Informe mês pretendido, cidade de saída (ex.: Brasília) ou pedidos especiais..."></textarea>
+          </div>
+
+          <div class="campo-full">
+            <button type="submit" class="btn btn-primario btn-largo">Gerar Solicitação de Orçamento</button>
+          </div>
+        </form>
+
+        <div id="resultado-cotacao" class="resultado-cotacao oculto" tabindex="-1" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato" class="rodape">
+    <div class="container rodape-grid">
+      <div class="rodape-marca">
+        <a href="#topo" class="logo-link logo-link-rodape" aria-label="Harpia Turismo — Voltar ao início" title="Voltar ao início">
+          <img
+          src="Harpia_Logo_Fundo-Branco.webp"
+          alt="Logo Harpia Turismo"
+          class="logo-img-rodape"
+        >
+        </a>
+        <div>
+          <h3>Harpia Turismo</h3>
+          <p>Consultoria de Viagens e Turismo — Atendimento em Brasília - DF e todo o Brasil.</p>
+          <p><strong>Gestão Comercial:</strong> Ana Helena Calixto Porpino</p>
+        </div>
+      </div>
+      <div>
+        <h4>Canais de Atendimento</h4>
+        <p>📞 Telefone / WhatsApp: (61) 98317-3865</p>
+        <p>📍 Brasília – Distrito Federal</p>
+        <p>🕒 Segunda a Sábado, das 09h às 20h</p>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>Projeto de Extensão Universitária II (Inovação e Empreendedorismo) – Francisco Alexandre Calixto | CST em Sistemas para Internet</p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=23"></script>
+</body>
+</html>
